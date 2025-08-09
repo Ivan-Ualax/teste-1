@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Calcule Seu IMC</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="imagem">
+        <img src="1-imagem-explicando-o-que-e-imc.webp" alt="imagem" />
+    </div>
+
+    <section class="container">
+
+        <h1>Calcule Seu IMC</h1>
+
+        <form id="formIMC">
+            <label for="altura" class="altura">Digite Sua Altura ( metros)</label>
+            <input type="number" id="altura" step="0.01" required />
+
+            <label for="peso" class="peso"><br>Digite Seu Peso (em kg)</label>
+            <input type="number" id="peso" step="0.1" required />
+
+            
+        
+
+         <button type="button" onclick="calcularIMC()">Enviar</button>
+        
+        </form>
+         
+         <div id="resultadoIMC">Resultado:</div>
+        
+       
+  
+    </section>
+    
+    
+
+    <script src="./imc.js"></script>
+</body>
+</html>
